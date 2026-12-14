@@ -1,7 +1,7 @@
 ### 2026.12.13.1100
 
-> The README's linked usage docs and CONTRIBUTING.md are listed as allowed Markdown files.
+> Main passes markdown-allowlist and readme-dedupe again.
 
-- Fix: `markdownAllowlist.allow` names `CONTRIBUTING.md` and the three `docs/usage` pages the README links.
-- Fix: the allowlist lists exact paths, as fitness 1.85 requires.
-- Test: a full fitness run on this branch passes every check.
+- Fix: `markdownAllowlist.allow` names only `CONTRIBUTING.md` and the three `docs/usage` pages, by exact path, with no glob and no default entry.
+- Fix: the `checkVersions` pin, which matched the default, is gone.
+- Docs: the README keeps its title and summary; the field visibility rule moves into the `Event` doc comments.

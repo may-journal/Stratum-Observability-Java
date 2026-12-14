@@ -6,21 +6,10 @@
   "proseBudget": {},
   "markdownAllowlist": {
     "allow": [
-      "**/README.md",
-      "docs/architecture*",
-      "docs/architecture*/**",
-      "docs/requirements/**",
-      "LICENSE*",
-      "CHANGELOG.md",
-      "changelog/**",
-      ".github/**",
       "CONTRIBUTING.md",
       "docs/usage/jfr.md",
       "docs/usage/log.md",
       "docs/usage/opentelemetry.md"
     ]
-  },
-  "checkVersions": {
-    "*": "v1"
   }
 }
