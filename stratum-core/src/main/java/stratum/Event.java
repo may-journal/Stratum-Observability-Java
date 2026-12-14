@@ -39,12 +39,15 @@ public record Event(
     return new Event(eventType, description, id, level, publicFields, privateFields, settings);
   }
 
-  /** This event with exactly these public fields. */
+  /** This event with exactly these public fields, which a plugin may show anywhere. */
   public Event publicFields(CatalogField... names) {
     return new Event(eventType, description, id, level, Set.of(names), privateFields, settings);
   }
 
-  /** This event with exactly these private fields. */
+  /**
+   * This event with exactly these private fields, whose values a plugin keeps out of what it sends.
+   * A field both public and private makes adding the catalog throw {@link CatalogException}.
+   */
   public Event privateFields(CatalogField... names) {
     return new Event(eventType, description, id, level, publicFields, Set.of(names), settings);
   }
