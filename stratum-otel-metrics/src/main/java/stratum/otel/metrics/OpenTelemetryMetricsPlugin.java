@@ -34,7 +34,8 @@ public final class OpenTelemetryMetricsPlugin implements Plugin {
   private final MeterProvider provider;
 
   /**
-   * A plugin that records through {@code provider}, whose readers and exporters the app configures.
+   * A plugin recording through {@code provider}, which the app builds and shuts down after its last
+   * publish to flush it.
    *
    * @param provider the provider whose meters receive every measurement; never null.
    */

@@ -12,7 +12,7 @@ You need a JDK 21 or later and Maven 3.9 or later.
 mvn -q verify
 ```
 
-`mvn verify` compiles every module and runs one JUnit class per [requirement doc](docs/requirements). It then holds JaCoCo coverage at 100%, Checkstyle at its thresholds and Spotless at google-java-format. Each test starts a real `Stratum`, publishes as an app does, and reads what the plugin or listener received.
+`mvn verify` compiles every module and runs one JUnit class per [requirement doc](../docs/requirements). It then holds JaCoCo coverage at 100%, Checkstyle at its thresholds and Spotless at google-java-format. Each test starts a real `Stratum`, publishes as an app does, and reads what the plugin or listener received.
 
 ## Checks
 
