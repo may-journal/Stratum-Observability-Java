@@ -4,12 +4,7 @@
     "maxLix": 50
   },
   "proseBudget": {},
-  "markdownAllowlist": {
-    "allow": [
-      "CONTRIBUTING.md",
-      "docs/usage/jfr.md",
-      "docs/usage/log.md",
-      "docs/usage/opentelemetry.md"
-    ]
+  "checkVersions": {
+    "*": "v1"
   }
 }

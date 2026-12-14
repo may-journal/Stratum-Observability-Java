@@ -18,7 +18,10 @@ public final class JfrPlugin implements Plugin {
   /** The name this plugin registers under. */
   public static final String NAME = "jfr";
 
-  /** The name of the flight event, which a recording enables and a reader filters on. */
+  /**
+   * The name of the flight event, which a recording enables and a reader filters on, as in {@code
+   * jfr print --events stratum.Event notes.jfr}.
+   */
   public static final String EVENT = "stratum.Event";
 
   /** The value every private field carries in an event, in place of what a person wrote. */

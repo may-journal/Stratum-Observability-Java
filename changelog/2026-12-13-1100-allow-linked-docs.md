@@ -2,6 +2,6 @@
 
 > Main passes markdown-allowlist and readme-dedupe again.
 
-- Fix: `markdownAllowlist.allow` names only `CONTRIBUTING.md` and the three `docs/usage` pages, by exact path, with no glob and no default entry.
-- Fix: the `checkVersions` pin, which matched the default, is gone.
-- Docs: the README keeps its title and summary; the field visibility rule moves into the `Event` doc comments.
+- Docs: `CONTRIBUTING.md` moves to `.github/CONTRIBUTING.md`, which GitHub reads and the default allowlist covers.
+- Docs: the `docs/usage` pages are deleted; their facts move into the Javadoc of `LogPlugin`, `JfrPlugin` and both OpenTelemetry plugins.
+- Docs: the README keeps its title and summary; the field visibility rule moves into the `Event` Javadoc.

@@ -32,7 +32,10 @@ public final class LogPlugin implements Plugin {
   private static final Map<Character, String> ESCAPES =
       Map.of('"', "\\\"", '\\', "\\\\", '\n', "\\n", '\r', "\\r", '\t', "\\t");
 
-  /** A plugin that writes through the loggers {@link System#getLogger(String)} returns. */
+  /**
+   * A plugin that writes through {@link System#getLogger(String)}, which reaches java.util.logging
+   * as is, SLF4J through {@code slf4j-jdk-platform-logging} and Log4j 2 through {@code log4j-jpl}.
+   */
   public LogPlugin() {}
 
   @Override

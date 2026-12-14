@@ -57,7 +57,8 @@ public final class OpenTelemetryLogsPlugin implements Plugin {
   private final LoggerProvider provider;
 
   /**
-   * A plugin that logs through {@code provider}, whose exporters the app configures.
+   * A plugin logging through {@code provider}, which the app builds and shuts down after its last
+   * publish to flush it.
    *
    * @param provider the provider whose loggers receive every record; never null
    */
