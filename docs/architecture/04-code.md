@@ -168,9 +168,3 @@ Numbers on classes and letters on relationships match the callout table.
 | U   | `BaseType` is an event type. | Its name matches any module's type named `BASE`. |
 | V   | Adding a listener returns its handle. | A screen stops listening when it closes. |
 | W   | A catalog refuses a key or id that another event holds. | The refusal names both events. |
-
-## Tests
-
-`mvn verify` runs the `src/test/java` folder of `stratum-core`, `stratum-otel-logs`, `stratum-otel-metrics`, `stratum-log` and `stratum-jfr`, one JUnit class per requirement doc. Each test starts a real `Stratum` for the notes catalog and publishes as an app does. It reads what the plugin or listener received, or compiles app code with the JDK compiler.
-
-The OpenTelemetry tests read records from an in-memory exporter and metrics from an in-memory reader. The text log tests read lines from a java.util.logging handler. The Flight Recorder tests read events back from a recording file. JaCoCo holds line and branch coverage of each module at 100%.
