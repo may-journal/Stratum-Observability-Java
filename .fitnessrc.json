@@ -1,10 +1,11 @@
 {
+  "agentAccounts": ["json-claude-bot"],
   "textReadability": {
     "maxGrade": 15,
     "maxLix": 50
   },
   "proseBudget": {},
   "checkVersions": {
-    "*": "v1"
+    "*": "v2"
   }
 }

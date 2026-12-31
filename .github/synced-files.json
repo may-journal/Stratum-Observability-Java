@@ -9,9 +9,10 @@
     ".github/ISSUE_TEMPLATE/plan.md": "2c1ab89641a3b0998b729393d42fce584e76dd50",
     ".github/ISSUE_TEMPLATE/research.md": "cbe1ce2684091de4bc2dc0a9afb83c13a92af6a4",
     ".github/PULL_REQUEST_TEMPLATE.md": "9807dccf8237043e5922d751e041075096858c36",
-    ".github/fitness-setup.md": "35f1dcbec0384e07a43b15119eb3cb7675a3fbd9",
-    ".github/workflows/org-pipeline.yml": "b3132260122013b2abe08e23c58e8a27f8fdb969",
-    "scripts/sync-green.sh": "f4b1f42ed77d1cb9b624c997d0f49a033ff0bf80"
+    ".github/fitness-setup.md": "a72325539b0c71b206a457bc5e0d661cbb058f2c",
+    ".github/workflows/org-pipeline.yml": "b2c34149175ebe2977732f10bcef0976b5359e2d",
+    ".github/workflows/sync-green.yml": "3a1150c9d1efb6e8c50e6febb3f0eb25d6540125",
+    "scripts/sync-green.sh": "d1053a2cb62171a45329fb3906d136e59f1715ea"
   },
-  "source": "may-journal/.github"
+  "source": "the org's settings repo"
 }
